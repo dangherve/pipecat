@@ -85,3 +85,5 @@ evals/llm-with-backend/test-runs/
 evals/rcs/test-runs/
 
 !buildTools
+
+!.woodpecker
